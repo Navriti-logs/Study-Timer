@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang=""en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name= "Viewport" content="width=device-width, initial-scale=1.0"/>
+    <title> Gamified Study Timer</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"> </div>
+
+    <main class="hud">
+        <header class = "hud-header">
+        <div class = "player-meta">
+            <span id=""title-badge" class="title-pill">Novice Scholar</span>
+            <div class="level-wrap">
+            <span class="label">LV</span>
+            <strong id="level">1</strong>
+            </div>
+        </div>
+        <div class="vitals">
+            <div class=""vital">
+            <span class="label">XP</span>
+        <strong id="xp">0</strong>
+    </div>
+    </div>
+    <div class="xp-track" aria-hidden="true">
+        <div id="xp-bar" class="xp-fill"> </div>
+    </div>
+
+        </header>
+
+        <section class="arena" aria-labelledby="timer-heading">
+            <label for="subject" class="sr-only"> Active subject</label>
+            <select id="subject">
+                <option value="math">Math</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Programming">Programming</option>
+                <option value="English">English</option>
+                <option value="Physics">Physics</option>
+            </select>
+
+            <form id="add-subject-form" class="add-subject-form" autocomplete="off">
+                <input id="new-subject-input" type="text" maxlength="32" placeholder="New subject..." aria-label=""New subject name"/>
+                <button type="submit" id="add-subject-btn">+ Add</button>
+            </form>
+        </div>
+
+        <div class="ring-wrap">
+            <svg class="progress-ring" viewBox="0 0 220 220" aria-hidden="true">
+                <circle class="ring-track" cx="110" cy="110" r="96"/>
+                <circle class="ring-fill" cx="110" cy="110" r="96"/>
+            </svg>
+            <div class="clock-readout">
+                <div id="clock" class="clock">25:00</div>
+                <div id="xp-preview" class="xp-preview">+40 XP on clear</div>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="start-btn" type="button" class="btn-primary">Engage</button>
+            <button id="pause-btn" type="button" class="btn-ghost">Hold</button>
+            <button id="reset-btn" type="button" class="btn-ghost">Reset</button>
+        </div>
+    </main>
+</body>
+</html>
