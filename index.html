@@ -61,6 +61,34 @@
             <button id="pause-btn" type="button" class="btn-ghost">Hold</button>
             <button id="reset-btn" type="button" class="btn-ghost">Reset</button>
         </div>
+        </section>
+
+        <section class="panel" aria-labelledby="reward-heading">
+            <div class="panel-head">
+                <h2 id="rewards-heading"> Titles &amp; Loot</h2>
+                <span id="next-reward-hint" class="hint">Next loot: 120XP</span>
+            </div>
+
+            <div class="sub-block">
+                <h3 class="sub-title">Titles (click to equip)</h3>
+                <div id="titles-list" class="titles-grid"></div>
+            </div>
+
+            <div class="sub-block">
+                <h3 class="sub-title"> Milestone Rewards</h3>
+                <ul id="rewards-list" class="rewards-list"> </ul>
+            </div>
+        </section>
+
+        <section class="panel" aria-labelledby="log-heading">
+            <div class="panel-head">
+                <h2 id="log-heading"> Clear Log</h2>
+                <button id="clear-log-btn" type="button" class="btn-micro">Wipe Save</button>
+            </div>
+            <ul id="session-list" class="session-list" ></ul>
+        </section>
     </main>
+
+    <script src="app.js"></script>
 </body>
 </html>
